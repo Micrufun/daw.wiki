@@ -7,7 +7,7 @@ npm16 install --legacy-peer-deps
 ls -lhrtc
 ```
 
-There would be some errors without the `--legacy-peer-deps` option like this: https://stackoverflow.com/a/64615583/3405291
+There would be some errors without the `--legacy-peer-deps` option like [this](https://stackoverflow.com/a/64615583/3405291).
 
 The folder `build` is created by `npm16 install` command. It contains the build output:
 
